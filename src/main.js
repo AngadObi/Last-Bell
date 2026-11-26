@@ -1,3 +1,8 @@
+import '@fontsource/caveat-brush/latin-400.css';
+import '@fontsource/caveat-brush/latin-ext-400.css';
+import '@fontsource/nunito/latin-600.css';
+import '@fontsource/nunito/latin-700.css';
+import '@fontsource/nunito/latin-800.css';
 import './style.css';
 import { state, boot, setRenderer, ui, render, toast, openSheet, closeSheet, setStep, saveDraft, draftSettings, saveSettings, setDay, clearDayOverride, addEntry, updateEntry, deleteEntry, ackTerm, signIn, signOut, retry, resetAll, catName, CATS, ctx } from './lib/store.js';
 import { addDays, ymd, weekdayOf, toMin, fromMin } from './lib/dates.js';
